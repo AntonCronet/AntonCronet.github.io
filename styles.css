@@ -140,7 +140,7 @@ nav {
 
 .cv-pages img {
   width: 100%;
-  max-width: 850px;
+  max-width: 1000px;
   height: auto;
   border-radius: 8px;
   border: 1px solid var(--border);
